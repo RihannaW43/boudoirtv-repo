@@ -3,7 +3,7 @@
         "Author":  "The Boudoir",
         "Name":  "BoudoirTV",
         "InternalName":  "BoudoirTV",
-        "AssemblyVersion":  "0.8.0.0",
+        "AssemblyVersion":  "0.8.1.0",
         "Description":  "Standalone media playback and placeable in-game televisions. Automatic house-based shared viewing on the independent BoudoirTV network.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/RihannaW43/boudoirtv-repo",
@@ -24,11 +24,11 @@
         "Punchline":  "Your in-game media player and television.",
         "AcceptsFeedback":  true,
         "IconUrl":  "https://raw.githubusercontent.com/RihannaW43/boudoirtv-repo/main/icon.png",
-        "DownloadLinkInstall":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.0/latest.zip",
+        "DownloadLinkInstall":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.1/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.1/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "LastUpdate":  1797288730,
-        "Changelog":  "Smaller command-opened controller, movable tools, lock and hide controls, independent video viewer."
+        "LastUpdate":  1797291397,
+        "Changelog":  "Command and installer shortcuts, compact optional chat, queue item deletion, character names, borderless viewer, independent controller scale."
     }
 ]
