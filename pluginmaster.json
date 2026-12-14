@@ -1,0 +1,34 @@
+[
+    {
+        "Author":  "The Boudoir",
+        "Name":  "BoudoirTV",
+        "InternalName":  "BoudoirTV",
+        "AssemblyVersion":  "0.7.1.0",
+        "Description":  "Standalone media playback and placeable in-game televisions. Automatic house-based shared viewing on the independent BoudoirTV network.",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/RihannaW43/boudoirtv-repo",
+        "Tags":  [
+                     "video",
+                     "tv",
+                     "media",
+                     "watch party"
+                 ],
+        "CategoryTags":  [
+                             "utility"
+                         ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "Your in-game media player and television.",
+        "AcceptsFeedback":  true,
+        "IconUrl":  "https://raw.githubusercontent.com/RihannaW43/boudoirtv-repo/main/icon.png",
+        "DownloadLinkInstall":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.7.1/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.7.1/latest.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1797287001,
+        "Changelog":  "Fix missing optional documentation during build; same multiplayer server and protocol."
+    }
+]
